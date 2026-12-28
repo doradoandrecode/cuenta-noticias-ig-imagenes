@@ -1,0 +1,42 @@
+[
+ {
+  "hora": "10:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/historias/historia-1.jpg"
+  ]
+ },
+ {
+  "hora": "12:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/historias/historia-2.jpg"
+  ]
+ },
+ {
+  "hora": "14:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/historias/historia-3.jpg"
+  ]
+ },
+ {
+  "hora": "16:30",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/historias/historia-4.jpg"
+  ]
+ },
+ {
+  "hora": "21:00",
+  "tipo": "CAROUSEL",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/resumen/01.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/resumen/02.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/resumen/03.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/resumen/04.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-28/resumen/05.jpg"
+  ],
+  "texto": "Las 4 noticias tech del día, en un minuto 👇\n\n1. 510.000 registros para la preventa de una gira: 330.000 eran bots (Fuente: Xataka)\n2. Consiguen arrancar iOS en móviles Android (Fuente: Xataka)\n3. Vodafone confirma un ciberataque con datos de casi 25.000 clientes (Fuente: Xataka)\n4. Alertas en tiempo real para que los molinos del Estrecho no maten aves (Fuente: Xataka)\n\n¿Cuál te ha sorprendido más?\n\n📷 Foto de archivo: Blogtrepreneur / Wikimedia Commons (CC BY 2.0)\n🤖 Imágenes 1, 2 y 4 ilustrativas, generadas con IA\n\n#tecnologia #noticiastech #bots #iOS #Android #ciberseguridad #Vodafone #energia #aves #pulsotech"
+ }
+]
