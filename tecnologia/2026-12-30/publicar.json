@@ -1,0 +1,42 @@
+[
+ {
+  "hora": "10:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/historias/historia-1.jpg"
+  ]
+ },
+ {
+  "hora": "12:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/historias/historia-2.jpg"
+  ]
+ },
+ {
+  "hora": "14:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/historias/historia-3.jpg"
+  ]
+ },
+ {
+  "hora": "16:30",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/historias/historia-4.jpg"
+  ]
+ },
+ {
+  "hora": "21:00",
+  "tipo": "CAROUSEL",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/resumen/01.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/resumen/02.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/resumen/03.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/resumen/04.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2026-12-30/resumen/05.jpg"
+  ],
+  "texto": "Las 4 noticias tech del día, en un minuto 👇\n\n1. Roban código de dos modelos Gemini 4 de Google en plena Navidad (Fuente: Hipertextual y blog de Google)\n2. PlayStation ya puede entrenar IA con tus datos (Fuente: The Verge y PPC Land)\n3. Gemini podrá funcionar sin internet en tu móvil (Fuente: Hipertextual)\n4. Un trineo español cruza la Antártida tirado por cometas gigantes (Fuente: Xataka)\n\n¿Cuál te ha sorprendido más?\n\n✏️ Ilustraciones: @pulsotech.es\n\n#tecnologia #noticiastech #IA #Google #Gemini #ciberseguridad #PlayStation #privacidad #Antartida #pulsotech"
+ }
+]
