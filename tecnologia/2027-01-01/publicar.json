@@ -1,0 +1,42 @@
+[
+ {
+  "hora": "10:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/historias/historia-1.jpg"
+  ]
+ },
+ {
+  "hora": "12:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/historias/historia-2.jpg"
+  ]
+ },
+ {
+  "hora": "14:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/historias/historia-3.jpg"
+  ]
+ },
+ {
+  "hora": "16:30",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/historias/historia-4.jpg"
+  ]
+ },
+ {
+  "hora": "21:00",
+  "tipo": "CAROUSEL",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/resumen/01.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/resumen/02.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/resumen/03.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/resumen/04.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-01/resumen/05.jpg"
+  ],
+  "texto": "Las 4 noticias tech del primer día de 2027, en un minuto 👇\n\n1. Una estrella a 11,5 años luz emite una señal de radio que podría delatar un planeta oculto (Fuente: Xataka)\n2. SpaceX usó a Claude para entrenar a Grok y Musk lo reconoce (Fuente: Xataka y The New York Times)\n3. Más renovables en España, pero un estudio avisa de las tardes sin sol ni viento (Fuente: Xataka)\n4. El jefe de IA de Microsoft avisa: llega una inteligencia alienígena (Fuente: Xataka)\n\n¿Cuál te ha sorprendido más?\n\n📷 Foto de archivo: JPL / NASA (dominio público)\n✏️ Ilustraciones: @pulsotech.es\n\n#tecnologia #noticiastech #IA #espacio #astronomia #Grok #Anthropic #renovables #energia #Microsoft #pulsotech"
+ }
+]
