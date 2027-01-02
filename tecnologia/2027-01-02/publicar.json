@@ -1,0 +1,34 @@
+[
+ {
+  "hora": "10:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-02/historias/historia-1.jpg"
+  ]
+ },
+ {
+  "hora": "12:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-02/historias/historia-2.jpg"
+  ]
+ },
+ {
+  "hora": "14:00",
+  "tipo": "STORY",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-02/historias/historia-3.jpg"
+  ]
+ },
+ {
+  "hora": "21:00",
+  "tipo": "CAROUSEL",
+  "imagenes": [
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-02/resumen/01.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-02/resumen/02.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-02/resumen/03.jpg",
+   "https://raw.githubusercontent.com/doradoandrecode/cuenta-noticias-ig-imagenes/main/tecnologia/2027-01-02/resumen/04.jpg"
+  ],
+  "texto": "Las 3 noticias tech del día, en un minuto 👇\n\n1. Un intruso accede a grabaciones de Plaud, la grabadora con IA (Fuente: The Verge y 9to5Google)\n2. China prepara su gran ley de IA con 81 artículos (Fuente: Xataka)\n3. Un termo de agua que se calienta con dos RTX 4090 (Fuente: Xataka)\n\n¿Cuál te ha sorprendido más?\n\n✏️ Ilustraciones: @pulsotech.es\n\n#tecnologia #noticiastech #IA #ciberseguridad #privacidad #China #hardware #Nvidia #pulsotech"
+ }
+]
